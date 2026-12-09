@@ -31,6 +31,215 @@ export type TrailEntry = {
 };
 
 export const trail: TrailEntry[] = [
+  // 11/29、11/30 是投票後的謝票車掃；區名取活動名稱先寫的那區，和車掃專區的對應方式一致
+  {
+    id: "2026-11-30-sweep-xinwu",
+    date: "2026-11-30",
+    kind: "visit",
+    district: "新屋區",
+    place: "新屋區、觀音區",
+    title: "在新屋區、觀音區謝票車隊掃街",
+    summary:
+      "11/29 傍晚預告 11/30 09:00 新屋區、觀音區車隊掃街，從新屋長祥宮出發、到草漯保障宮；當天直播貼文寫：「世杰要親自向每一位小企鵝、小桃企，一路相伴的志工夥伴，以及所有市民朋友，再次致上最深、最真誠的感謝。」隔天早上貼文寫：「感恩謝票車掃第二天，來到新屋、觀音、平鎮、楊梅、龍潭和大溪。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！新屋區＆觀音區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgWO30tI_If", date: "2026-11-30" },
+      { outlet: "黃世杰 Threads", title: "感恩謝票車掃第二天，來到新屋、觀音、平鎮、楊梅、龍潭和大溪", url: "https://www.threads.com/@schuanglawyer/post/DgYzs82o4hx", date: "2026-12-01" },
+      { outlet: "黃世杰 Threads", title: "11/30 新屋區、觀音區車隊掃街（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqjdFo5V6", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "新屋區、觀音區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqkRzI8s_", date: "2026-11-29" },
+    ],
+  },
+  {
+    id: "2026-11-30-sweep-pingzhen",
+    date: "2026-11-30",
+    kind: "visit",
+    district: "平鎮區",
+    place: "平鎮區、楊梅區",
+    title: "在平鎮區、楊梅區謝票車隊掃街",
+    summary:
+      "11/29 傍晚預告 11/30 14:00 平鎮區、楊梅區車隊掃街，從工業七路出發、到幸福鹿時尚美食館；當天下午直播貼文寫：「謝謝大家給我力量，謝謝你們一直都在，我也會一直都在，繼續跟每個桃園人杰伴同行❤️」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！平鎮區＆楊梅區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgWuC4MI2ox", date: "2026-11-30" },
+      { outlet: "黃世杰 Threads", title: "感恩謝票車掃第二天，來到新屋、觀音、平鎮、楊梅、龍潭和大溪", url: "https://www.threads.com/@schuanglawyer/post/DgYzs82o4hx", date: "2026-12-01" },
+      { outlet: "黃世杰 Threads", title: "11/30 平鎮區、楊梅區車隊掃街（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqjdFo5V6", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "平鎮區、楊梅區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqkRzI8s_", date: "2026-11-29" },
+    ],
+  },
+  {
+    id: "2026-11-30-sweep-longtan",
+    date: "2026-11-30",
+    kind: "visit",
+    district: "龍潭區",
+    place: "龍潭區、大溪區",
+    title: "在龍潭區、大溪區謝票車隊掃街",
+    summary:
+      "11/29 傍晚預告 11/30 19:00 龍潭區、大溪區車隊掃街，從龍元宮出發、到福滿堂；出發前貼文寫：「龍潭、大溪感恩謝票車掃，很快就要開始！但要麻煩大家等我一下，龍潭來了好多小企鵝🐧」結束後貼文寫：「感恩謝票車掃完成，謝謝大家，深深感謝。」隔天早上貼文寫：「謝謝大家關心我的動向，現在我最想做的一件事，就是多陪伴家人，謝謝他們這大半年來的體諒。」「世杰不會離開，也請各位小企鵝、小桃企繼續跟我杰伴同行。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "感恩謝票車掃完成，謝謝大家，深深感謝", url: "https://www.threads.com/@schuanglawyer/post/DgXmUpgI0GC", date: "2026-11-30" },
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！龍潭區＆大溪區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgXU8yTI5Jg", date: "2026-11-30" },
+      { outlet: "黃世杰 Threads", title: "龍潭、大溪感恩謝票車掃，很快就要開始！", url: "https://www.threads.com/@schuanglawyer/post/DgXROGCCM-V", date: "2026-11-30" },
+      { outlet: "黃世杰 Threads", title: "感恩謝票車掃第二天，來到新屋、觀音、平鎮、楊梅、龍潭和大溪", url: "https://www.threads.com/@schuanglawyer/post/DgYzs82o4hx", date: "2026-12-01" },
+      { outlet: "黃世杰 Threads", title: "11/30 龍潭區、大溪區車隊掃街（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqjdFo5V6", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "龍潭區、大溪區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgUqkRzI8s_", date: "2026-11-29" },
+    ],
+  },
+  {
+    id: "2026-11-29-sweep-zhongli",
+    date: "2026-11-29",
+    kind: "visit",
+    district: "中壢區",
+    place: "中壢區、八德區",
+    title: "在中壢區、八德區謝票車隊掃街",
+    summary:
+      "投票當天深夜貼文寫：「雖然今天的結果不如預期，但我最想做的，依然是向每位一路支持世杰的朋友，深深說一聲『謝謝』。」並預告隔天站上車隊謝票，09:00 中壢區、八德區車隊掃街從南競辦公室出發、回到南競辦公室；當天直播貼文寫：「世杰要感謝每一位小企鵝、小桃企，感謝一路相伴的志工夥伴，感謝235萬市民朋友。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！中壢區＆八德區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgTm3hEI-RF", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "明天，世杰會站上車隊謝票（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjQkAo3Ln", date: "2026-11-28" },
+      { outlet: "黃世杰 Threads", title: "中壢區、八德區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjRqvI2M1", date: "2026-11-28" },
+    ],
+  },
+  {
+    id: "2026-11-29-sweep-dayuan",
+    date: "2026-11-29",
+    kind: "visit",
+    district: "大園區",
+    place: "大園區、蘆竹區",
+    title: "在大園區、蘆竹區謝票車隊掃街",
+    summary:
+      "投票當天深夜預告 11/29 14:00 大園區、蘆竹區車隊掃街，從大園仁壽宮出發、到南崁五福宮；當天傍晚貼文寫：「今天沿途看見無數親切揮手的鄉親，還有為我比讚、加油打氣的每位小企鵝、小桃企，每一次眼神的交會，都讓我覺得無比溫暖與堅定。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！大園區＆蘆竹區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgUJTS_ow0o", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "今天沿途看見無數親切揮手的鄉親", url: "https://www.threads.com/@schuanglawyer/post/DgUqjdFo5V6", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "明天，世杰會站上車隊謝票（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjQkAo3Ln", date: "2026-11-28" },
+      { outlet: "黃世杰 Threads", title: "大園區、蘆竹區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjRqvI2M1", date: "2026-11-28" },
+    ],
+  },
+  {
+    id: "2026-11-29-sweep-taoyuan",
+    date: "2026-11-29",
+    kind: "visit",
+    district: "桃園區",
+    place: "桃園區、龜山區",
+    title: "在桃園區、龜山區謝票車隊掃街",
+    summary:
+      "投票當天深夜預告 11/29 19:00 桃園區、龜山區車隊掃街，從文青水園水資源回收中心出發、到北競總；當天深夜貼文寫：「謝謝51萬5,453位走進投票所支持我的朋友，謝謝每一位市民朋友。」「今天走過中壢、八德、大園、蘆竹、龜山和桃園，看見許多人特地在路邊等我，只為了讓我知道，他們會繼續為我加油。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天我說得最多的兩個字，就是「謝謝」", url: "https://www.threads.com/@schuanglawyer/post/DgVL-77o3g3", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "【直播中】黃世杰感謝有您！桃園區＆龜山區謝票車隊掃街", url: "https://www.threads.com/@schuanglawyer/post/DgUr2xno6wX", date: "2026-11-29" },
+      { outlet: "黃世杰 Threads", title: "明天，世杰會站上車隊謝票（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjQkAo3Ln", date: "2026-11-28" },
+      { outlet: "黃世杰 Threads", title: "桃園區、龜山區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgSjRqvI2M1", date: "2026-11-28" },
+    ],
+  },
+  {
+    id: "2026-11-27-dazhu-market",
+    date: "2026-11-27",
+    kind: "visit",
+    // 同一則貼文寫了蘆竹、桃園、中壢三地；地圖上依寫明地點的大竹市場歸蘆竹區
+    district: "蘆竹區",
+    place: "蘆竹大竹市場",
+    title: "到蘆竹大竹市場，在桃園、中壢徒步掃街",
+    summary:
+      "當天深夜貼文寫：「今天除了車隊掃街，我也來到蘆竹大竹市場，桃園、中壢徒步掃街。一步一腳印，鍥而不捨拚到最後一刻！」晚上 8 點的貼文寫：「小企鵝陸戰隊🐧中壢區徒步掃街拜票中！」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天除了車隊掃街，我也來到蘆竹大竹市場，桃園、中壢徒步掃街", url: "https://www.threads.com/@schuanglawyer/post/DgP7Z3kIwE9", date: "2026-11-27" },
+      { outlet: "黃世杰 Threads", title: "小企鵝陸戰隊中壢區徒步掃街拜票中！", url: "https://www.threads.com/@schuanglawyer/post/DgPoectCG6c", date: "2026-11-27" },
+    ],
+  },
+  {
+    id: "2026-11-27-sweep-xinwu",
+    date: "2026-11-27",
+    kind: "visit",
+    district: "新屋區",
+    place: "新屋區",
+    title: "回到家鄉新屋車隊掃街",
+    summary:
+      "前一天預告 11/27 13:30 新屋區車隊掃街 ft. 企鵝阿姆，從長祥宮出發、到新屋分院旁；當天傍晚貼文寫：「明天，就是決定桃園未來的投票日，世杰選擇回到最初的起點，回到我的家鄉新屋、我求學的中壢。」當天深夜貼文寫：「今天傍晚，我完成這個月以來的27場車隊掃街。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "世杰選擇回到最初的起點，回到我的家鄉新屋、我求學的中壢", url: "https://www.threads.com/@schuanglawyer/post/DgPlO_sI59I", date: "2026-11-27" },
+      { outlet: "黃世杰 Threads", title: "今天沒有晚安圖，只想跟大家說幾句心裡話", url: "https://www.threads.com/@schuanglawyer/post/DgP-YJFo1I9", date: "2026-11-27" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃腳步不停，繼續出發中壢區、新屋區！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgNbQcHE_38", date: "2026-11-26" },
+      { outlet: "黃世杰 Threads", title: "中壢區、新屋區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgNbkFOknTL", date: "2026-11-26" },
+    ],
+  },
+  {
+    id: "2026-11-27-sweep-zhongli",
+    date: "2026-11-27",
+    kind: "visit",
+    district: "中壢區",
+    place: "中壢區",
+    title: "回到求學的中壢車隊掃街",
+    summary:
+      "前一天預告 11/27 11:00 中壢區車隊掃街 ft. 企鵝阿姆，從南競辦公室出發、回到南競辦公室；當天傍晚貼文寫：「世杰選擇回到最初的起點，回到我的家鄉新屋、我求學的中壢。一路走來，流過的汗水、握過的每雙手都歷歷在目，都是讓世杰繼續向前最大的力量。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "世杰選擇回到最初的起點，回到我的家鄉新屋、我求學的中壢", url: "https://www.threads.com/@schuanglawyer/post/DgPlO_sI59I", date: "2026-11-27" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃腳步不停，繼續出發中壢區、新屋區！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgNbQcHE_38", date: "2026-11-26" },
+      { outlet: "黃世杰 Threads", title: "中壢區、新屋區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgNbkFOknTL", date: "2026-11-26" },
+    ],
+  },
+  {
+    // 路線圖卡是李宗豪的「豪友同行 龜山車掃」（09:30、14:00 兩段），貼文沒寫世杰跟了哪幾段，所以沒有收進行程預告
+    id: "2026-11-26-sweep-guishan",
+    date: "2026-11-26",
+    kind: "visit",
+    district: "龜山區",
+    place: "龜山區",
+    title: "和李宗豪在龜山區車隊掃街",
+    summary: "當天早上貼文寫：「龜山的市民朋友早安！我跟李宗豪議員車隊掃街中🚗」並貼出當天的路線圖卡（李宗豪的「豪友同行 龜山車掃」）。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "龜山的市民朋友早安！我跟李宗豪議員車隊掃街中", url: "https://www.threads.com/@schuanglawyer/post/DgMAL1VCctJ", date: "2026-11-26" },
+      { outlet: "黃世杰 Threads", title: "今天的路線", url: "https://www.threads.com/@schuanglawyer/post/DgMATVACTL0", date: "2026-11-26" },
+    ],
+  },
+  {
+    id: "2026-11-26-huilong",
+    date: "2026-11-26",
+    kind: "visit",
+    district: "龜山區",
+    place: "迴龍站路口",
+    title: "到迴龍站路口，向準備去雙北上班的市民打招呼",
+    summary:
+      "前一天預告 11/26（四）07:30 在迴龍派出所前（集合地點龜山區萬壽路一段中正路路口）；當天貼文寫：「迴龍位在龜山、新北交界，是跨越行政區劃的生活圈，我相信城市地理上的邊界不該是建設的侷限，應該是雙邊合作的發軔。」北北基桃四位候選人已經建立聯繫機制，未來進入市府將成立正式的跨市合作平台；針對迴龍的發展，也會跟未來的新北市長蘇巧慧展開跨市合作，加速打通捷運棕線，推動邊界公車協作與交維聯防。",
+    policies: ["three-hubs-six-lines"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天一早，我到迴龍站路口，向準備去雙北上班的市民打招呼", url: "https://www.threads.com/@schuanglawyer/post/DgMJB_7CfRN", date: "2026-11-26" },
+      { outlet: "黃世杰 Threads", title: "迴龍的市民朋友，我們明天早上見（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgKm5H5oGXB", date: "2026-11-25" },
+      { outlet: "黃世杰 Threads", title: "迴龍的朋友在哪裡！明天早上見！", url: "https://www.threads.com/@schuanglawyer/post/DgKooifID3k", date: "2026-11-25" },
+    ],
+  },
+  {
+    // 兩場車掃的當天貼文合在一起寫、沒有分場，收成一筆
+    id: "2026-11-24-sweep-taoyuan",
+    date: "2026-11-24",
+    kind: "visit",
+    district: "桃園區",
+    place: "桃園區",
+    title: "和企鵝阿姆在桃園區車隊掃街",
+    summary:
+      "前一天預告 11/24 09:00 桃園區車隊掃街（中路）、14:00 桃園區車隊掃街（藝文），兩場都從北競總出發；當天深夜貼文寫：「謝謝老婆、企鵝阿姆今天不畏風雨陪我車掃」，隔天又寫：「昨天我老婆的企鵝舞很受歡迎，就算天氣不好，他還是展現活力，鼓舞身邊每一個人，也包括有點I的我。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "謝謝老婆、企鵝阿姆今天不畏風雨陪我車掃", url: "https://www.threads.com/@schuanglawyer/post/DgITNvII5qs", date: "2026-11-24" },
+      { outlet: "黃世杰 Threads", title: "昨天我老婆的企鵝舞很受歡迎", url: "https://www.threads.com/@schuanglawyer/post/DgJwCa5CD_z", date: "2026-11-25" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃，桃園中路的市民朋友我們來了！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgEybq5k76a", date: "2026-11-23" },
+      { outlet: "黃世杰 Threads", title: "09:00 桃園區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgEyk9Vo_hS", date: "2026-11-23" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃，桃園藝文特區的朋友我們來了！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgFCFhgo71o", date: "2026-11-23" },
+      { outlet: "黃世杰 Threads", title: "藝文特區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DgFCN_Po-OU", date: "2026-11-23" },
+    ],
+  },
+  {
+    // 隔天 09:09 的貼文寫「杰伴車隊來到中壢、平鎮、八德」，那時 11/24 的車掃剛從桃園區出發，寫的是前一天；
+    // 11/23 晚上另有「今晚八德車掃」的貼文。中壢、平鎮那幾場的時間貼文沒寫；區名依當晚的八德區
+    id: "2026-11-23-sweep-bade",
+    date: "2026-11-23",
+    kind: "visit",
+    district: "八德區",
+    place: "中壢、平鎮、八德",
+    title: "杰伴車隊來到中壢、平鎮、八德",
+    summary:
+      "當天晚上貼文寫：「今晚八德車掃，準備上車出發前，被一群小小企鵝攔住」，他們用純真的童音唱〈有一個人叫黃世杰〉幫世杰加油打氣。隔天早上貼文寫：「杰伴車隊來到中壢、平鎮、八德🚗沿途每一雙揮舞的手、每一聲熱情的加油，都在傳達同一個心聲，桃園不能再等！」感謝總召蔡其昌會長來給他擁抱，感謝張雅琳委員三度站上戰車相挺。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今晚八德車掃，準備上車出發前被一群小小企鵝攔住", url: "https://www.threads.com/@schuanglawyer/post/DgFlZa9CI-j", date: "2026-11-23" },
+      { outlet: "黃世杰 Threads", title: "杰伴車隊來到中壢、平鎮、八德", url: "https://www.threads.com/@schuanglawyer/post/DgGvdqrIzWa", date: "2026-11-24" },
+    ],
+  },
   {
     id: "2026-11-23-zhongli-junction",
     date: "2026-11-23",
@@ -38,8 +247,25 @@ export const trail: TrailEntry[] = [
     district: "中壢區",
     place: "環北路、延平路口",
     title: "在環北路、延平路口向上班上課的市民問好",
-    summary: "早上貼文寫：「中壢早安☀️我在環北路、延平路口，跟上班上課的市民朋友問好！」",
-    sources: [{ outlet: "黃世杰 Threads", title: "中壢早安，我在環北路、延平路口跟上班上課的市民朋友問好", url: "https://www.threads.com/@schuanglawyer/post/DgEBEkKiDAg", date: "2026-11-23" }],
+    summary:
+      "早上貼文寫：「中壢早安☀️我在環北路、延平路口，跟上班上課的市民朋友問好！」中午的貼文寫，前一天下午和中壢隊的議員出席親子座談會後，「今天早上我們也站在路口，向早起上班上課的市民朋友打聲招呼說早安！」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "中壢早安，我在環北路、延平路口跟上班上課的市民朋友問好", url: "https://www.threads.com/@schuanglawyer/post/DgEBEkKiDAg", date: "2026-11-23" },
+      { outlet: "黃世杰 Threads", title: "中壢是南桃園發展的重要引擎，也是我童年成長的地方", url: "https://www.threads.com/@schuanglawyer/post/DgEaX3Io3Yt", date: "2026-11-23" },
+    ],
+  },
+  {
+    // 貼文沒寫座談會的地點
+    id: "2026-11-22-zhongli-forum",
+    date: "2026-11-22",
+    kind: "event",
+    title: "出席中壢隊「團杰中壢 四席全上」親子座談會",
+    summary:
+      "隔天貼文寫：「昨天下午，我出席中壢隊『團杰中壢 四席全上』親子座談會」，和彭俊豪、魏筠、張曉昀、黃崇真四位議員合體。貼文也提到，中壢的交通未來要加速鐵路地下化進程、改善公車路網，兼顧人本交通與通學安全；醫療方面優先發展癌症、兒童、高齡及急重症特色醫療，全力爭取桃園第二座醫學中心。",
+    policies: ["three-hubs-six-lines", "bus-network-reform", "people-first-streets", "better-healthcare"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "中壢是南桃園發展的重要引擎，也是我童年成長的地方", url: "https://www.threads.com/@schuanglawyer/post/DgEaX3Io3Yt", date: "2026-11-23" },
+    ],
   },
   {
     // 預告寫「蔡英文總統」、直播貼文寫「蔡英文前總統」，summary 照直播貼文

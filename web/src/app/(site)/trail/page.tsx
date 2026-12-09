@@ -7,7 +7,7 @@ import { type SweepItem, TrailSweeps } from "@/components/trail/trail-sweeps";
 import { formatDay, policies, shortTitle } from "@/data/policies";
 import { routeMaps } from "@/data/route-maps";
 import { finishText, placeText, routeSlug, routeText, schedule, scheduleDate, scheduleNote, timeText } from "@/data/schedule";
-import { districts, trail, trailKindLabel } from "@/data/trail";
+import { type District, districts, trail, trailKindLabel } from "@/data/trail";
 import { pageMetadata } from "@/lib/metadata";
 import { routeListCardSize, routeMapCardSize, scheduleCardSize } from "@/lib/schedule-layout";
 import { candidateFull } from "@/lib/seo";
@@ -70,8 +70,15 @@ const scheduleDays: ScheduleCardDay[] = schedule.map((d) => ({
 }));
 const lineUrl = site.candidate.socials.find((s) => s.key === "line")!.url;
 
-/** 活動名稱看得出的行政區：「楊梅區車隊掃街」「龜山市場掃街」；「南崁市場掃街」看不出來 */
-const sweepDistrict = (title: string) => districts.find((d) => title.includes(d) || title.startsWith(d.slice(0, -1))) ?? null;
+/**
+ * 活動名稱看得出的行政區：「楊梅區車隊掃街」「龜山市場掃街」；「南崁市場掃街」看不出來。
+ * 名稱有兩區時（「新屋區、觀音區車隊掃街」）取先寫的那區。
+ */
+const sweepDistrict = (title: string) => {
+  const at = (d: District) => (title.includes(d) ? title.indexOf(d) : title.startsWith(d.slice(0, -1)) ? 0 : -1);
+  const found = districts.filter((d) => at(d) >= 0).sort((a, b) => at(a) - at(b));
+  return found[0] ?? null;
+};
 
 /**
  * 車隊掃街專區：行程預告裡活動名稱有「掃街」的場次。
