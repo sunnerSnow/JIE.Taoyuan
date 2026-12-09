@@ -26,6 +26,58 @@ export const changeTypeInfo: Record<ChangeType, { label: string; desc: string }>
 
 export const changelog: ChangeEntry[] = [
   {
+    id: "2026-11-23-tourism",
+    date: "2026-11-23",
+    type: "added",
+    title: "新增政見「觀光四個方向」",
+    summary:
+      "對照候選人 11 月 20 日的政見總整理時，發現本站還沒收錄這一項。收錄候選人 10 月 10 日在 Threads 提出的觀光四個方向：桃園觀光品牌重塑、北橫觀光專責治理、步道漁港單車道全面升級、國門首站加深體驗；具體做法依貼文附的 4 張圖卡整理，包括設立北橫風景區營運辦公室、更新竹圍及永安漁港、規劃 8、24、72 小時旅遊行程等。未來發展島多了一間旅遊服務中心。",
+    policies: ["tourism-four"],
+  },
+  {
+    id: "2026-11-23-a7",
+    date: "2026-11-23",
+    type: "added",
+    title: "新增政見「A7 重劃區：人口成長，公共建設要跟上」",
+    summary:
+      "對照候選人 11 月 20 日的政見總整理時，發現本站還沒收錄這一項。收錄候選人 9 月 21 日在 Threads 提出的 A7 重劃區主張：加速公園建設、推動滯洪池活化，補足社區、運動及社福設施，解決產專區住宅污水接管問題，改善公車班次站點、完善捷運接駁，打通長慶一街，加速大崙高中設校。宜居環境島多了一棟重劃區新大樓。",
+    policies: ["a7-public-works"],
+  },
+  {
+    id: "2026-11-23-official-posts",
+    date: "2026-11-23",
+    type: "source",
+    title: "15 項政見補上候選人原始貼文",
+    summary:
+      "候選人 11 月 20 日在 Threads 列出每項政見的原始貼文連結，本站逐一對照，把還沒列出的貼文補成官方佐證：公車（7/22 市營公車治理新架構）、科技執法合理化（7/24）、育兒（7/20 首次提出的版本）、十分鐘遊戲圈（8/24）、教育（9/28，以及 6/24 談營養午餐）、敬老愛心卡（6/26）、垃圾費隨袋徵收（7/26）、毛孩友善（10/1）、農民降溫設備（8/5）、產業好發展（8/13 台積電五大方針、9/26）、青年（9/18）、運動城市（9/9）、客家（10/8）、馬祖交流（10/29）。健保費補助改以候選人 7 月 15 日的貼文為主要來源，年齡範圍照貼文寫 0–12 歲。內容和本頁版本不同的，寫在各政見頁的補充說明。",
+    policies: [
+      "bus-network-reform",
+      "fair-traffic-enforcement",
+      "friendly-childcare",
+      "ten-minute-playgrounds",
+      "education-five",
+      "senior-card-plus",
+      "garbage-fee-consensus",
+      "pet-friendly",
+      "farmer-heat-relief",
+      "industry-four",
+      "youth-five",
+      "sports-city",
+      "hakka-language",
+      "matsu-exchange",
+      "nhi-premium-subsidy",
+    ],
+  },
+  {
+    id: "2026-11-19-healthcare",
+    date: "2026-11-19",
+    type: "source",
+    title: "醫療政見補上重啟清大醫院 BOT 計畫",
+    summary:
+      "候選人 11 月 17 日在 Threads 寫到要打造兒童、高齡、急重症及癌症等特色醫療院所、推動醫護安居專案、重啟清大醫院BOT計畫（由市府主動整合學校、中央、民間醫療團隊），並積極布局桃園的第二座醫學中心。列為官方佐證，政見說明補上重啟清大醫院 BOT 計畫，貼文原句寫在補充說明；貼文沒有寫時程與經費。",
+    policies: ["better-healthcare"],
+  },
+  {
     id: "2026-11-10-agriculture",
     date: "2026-11-10",
     type: "added",

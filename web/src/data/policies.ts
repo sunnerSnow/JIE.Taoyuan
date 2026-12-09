@@ -121,9 +121,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.threads.com/@schuanglawyer/post/DeHNXWnEyoO",
     sourceType: "candidate",
     publishedAt: "2026-10-05",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "我主張推動「市營公車治理新架構」",
+        url: "https://www.threads.com/@schuanglawyer/post/DbFjx3omoxN",
+        date: "2026-07-22",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -188,6 +195,10 @@ export const policies: Policy[] = [
       },
       {
         kind: "supplement",
+        text: "候選人 2026-07-22 的 Threads 貼文先提出「市營公車治理新架構」四點：市府角色轉型，從被動補貼、監督升格為公共運輸總規劃師；打造大桃園生活圈路網，把傳統放射型調整為貫穿型、環狀型路線；提升服務品質及經營績效；導入 AI 數據模型、數位雙生，找出塞車熱點與服務盲點。11 月 20 日的政見總整理把這則和 10 月 5 日的公車政見並列。",
+      },
+      {
+        kind: "supplement",
         text: "2026-10-11 在蘆竹，黃世杰說明三級路網是「幹線、生活圈路線及城鄉末端機動接駁」，並主張在適當地點設置轉運空間、串聯捷運、公車及 YouBike（聯合報）；2026-10-18 北區競總成立時，他把重整公車資訊系統、建立三級路網、加速捷運建設合稱為「交通新治理」（ETtoday）。",
       },
       {
@@ -245,9 +256,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5516299",
     sourceType: "media",
     publishedAt: "2026-07-24",
-    retrievedAt: "2026-10-29",
-    updatedAt: "2026-10-29",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "我是黃世杰，我要推動「科技執法合理化」",
+        url: "https://www.threads.com/@schuanglawyer/post/DbKAn5sCWz0",
+        date: "2026-07-24",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 Threads",
@@ -475,10 +493,23 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.threads.com/@schuanglawyer/post/Dexzk4uE8L5",
     sourceType: "candidate",
     publishedAt: "2026-10-22",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "育兒路不孤單，世杰來當你的神隊友",
+        url: "https://www.threads.com/@schuanglawyer/post/DbA50ALCbRO",
+        date: "2026-07-20",
+      },
+    ],
     notes: [
       { kind: "clarify", text: "「第二胎補助托育費用」依附圖原文，適用於送托公托、準公共托嬰中心或找準公共保母，不是所有托育方式全面補助。" },
+      {
+        kind: "supplement",
+        text: "候選人 2026-07-20 的 Threads 貼文〈育兒路不孤單，世杰來當你的神隊友〉先提出四點：打造一站式「透明托育地圖」、活化閒置空間擴大公托量能、成立「企業托育桃園隊」（加碼補助企業新設托嬰中心、幼兒園，籌組「企業托育技術輔導團」）、建置「高風險場域預警機制」。本頁的四大主張是 10 月 22 日正式提出的版本。",
+      },
       {
         kind: "check",
         text: "腸病毒疫苗：貼文內文寫「推動腸病毒疫苗補助」，附圖寫「0–6 歲幼兒免費接種」。本頁採附圖較具體的寫法，實際對象與方式以日後正式方案為準。",
@@ -537,9 +568,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/politics/breakingnews/5550560",
     sourceType: "media",
     publishedAt: "2026-08-24",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "讓桃園不只有特色公園，一起走向遊戲城市！",
+        url: "https://www.threads.com/@schuanglawyer/post/Dcany5WiRyw",
+        date: "2026-08-24",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -625,9 +663,23 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.chinatimes.com/realtimenews/20260928002085-260407",
     sourceType: "media",
     publishedAt: "2026-09-28",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "今天，世杰正式提出教育政見",
+        url: "https://www.threads.com/@schuanglawyer/post/Dd0k-CWD1NN",
+        date: "2026-09-28",
+      },
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "孩子在學校吃的每一餐，不只是填飽肚子",
+        url: "https://www.threads.com/@schuanglawyer/post/DZ-I7P8iV_c",
+        date: "2026-06-24",
+      },
       {
         type: "media",
         outlet: "匯流新聞網",
@@ -903,7 +955,7 @@ export const policies: Policy[] = [
     problemStatement:
       "有些長輩明明身體不舒服，卻因為醫院太遠、交通不方便而選擇忍耐；對長者、行動不便或需要家人陪同就醫的市民來說，光是出門看病就是一大障礙。桃園人口急遽成長，醫療資源分布卻嚴重不均。",
     description:
-      "政見主張縮短城鄉的醫療資源落差，用實際支持留住優秀的醫護人才，打造更完整、更均衡的桃園醫療體系，同時積極為桃園第二座醫學中心布局。具體分成三大主張。",
+      "政見主張縮短城鄉的醫療資源落差，用實際支持留住優秀的醫護人才，打造更完整、更均衡的桃園醫療體系，同時積極為桃園第二座醫學中心布局，並重啟清大醫院 BOT 計畫。具體分成三大主張。",
     pillars: [
       {
         title: "打造桃園特色醫療中心網絡",
@@ -921,16 +973,29 @@ export const policies: Policy[] = [
       },
     ],
     audience: "長者、行動不便或需要陪同就醫的市民，以及醫護人員",
-    tags: ["醫療", "醫學中心", "醫護", "早療", "心理健康", "醫養合一"],
+    tags: ["醫療", "醫學中心", "清大醫院", "醫護", "早療", "心理健康", "醫養合一"],
     status: "proposed",
     sourceTitle: "黃世杰 Threads 貼文〈讓好醫療留在桃園〉",
     sourceUrl: "https://www.threads.com/@schuanglawyer/post/DdQrQX7E0BO",
     sourceType: "candidate",
     publishedAt: "2026-09-14",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-19",
+    updatedAt: "2026-11-19",
+    extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "我是黃世杰，我要發展桃園的特色醫療、縮短城鄉醫療資源落差",
+        url: "https://www.threads.com/@schuanglawyer/post/Df1RlLcCICG",
+        date: "2026-11-17",
+      },
+    ],
     notes: [
       { kind: "supplement", text: "「積極為桃園第二座醫學中心布局」出自貼文內文；貼文與附圖都沒有列出具體地點、做法或時程。" },
+      {
+        kind: "supplement",
+        text: "「重啟清大醫院 BOT 計畫」出自候選人 2026 年 11 月 17 日的貼文：「我們要重啟清大醫院BOT計畫，由市府主動整合學校、中央、民間醫療團隊。同時積極布局桃園的第二座醫學中心」。同一則貼文寫要打造「兒童、高齡、急重症及癌症等特色醫療院所」，比 9 月的附圖多了急重症。貼文沒有寫時程與經費。",
+      },
     ],
     scenarios: [
       {
@@ -969,9 +1034,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.youtube.com/shorts/zc86dxHW0eU",
     sourceType: "candidate",
     publishedAt: "2026-10-15",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "針對「敬老愛心卡」，黃世杰主張",
+        url: "https://www.threads.com/@schuanglawyer/post/DaCxg_Dib7D",
+        date: "2026-06-26",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -1057,18 +1129,25 @@ export const policies: Policy[] = [
     summary: "補助 0–12 歲兒童及 65 歲以上長者的健保費，減輕「上有老、下有小」家庭的經濟負擔。",
     problemStatement: "上有老、下有小的「三明治世代」青壯年家庭，同時承擔家庭照顧與經濟負擔。",
     description:
-      "這是 7 月 27 日首波六大政見中的福利政策，與敬老愛心卡升級一起提出。政見希望成為「三明治世代」的堅實後盾，由政府實質減輕上有老、下有小的家庭經濟負擔。",
+      "候選人 7 月 15 日在 Threads 以「老幼健保政府扛，青壯世代安心闖」提出，7 月 27 日首波六大政見再與敬老愛心卡升級一起列為福利政策。他指出現行的健保補助政策大多只討論到 0 至 6 歲幼兒，但孩子上小學後安親、才藝等支出倍增，長輩的醫療照護需求也在增加；政見希望從實質減輕家庭負擔做起，疼惜青壯世代。",
     approach: ["全面補助 0–12 歲幼童健保費", "全面補助 65 歲以上長者健保費"],
     audience: "家中有 0–12 歲兒童或 65 歲以上長者的家庭",
     tags: ["健保費", "兒童", "長者", "補助"],
     status: "proposed",
-    sourceTitle: "中央社〈黃世杰公布首波政見 六大面向盼更貼近人民需求〉",
-    sourceUrl: "https://www.cna.com.tw/news/aloc/202607270113.aspx",
-    sourceType: "media",
-    publishedAt: "2026-07-27",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    sourceTitle: "黃世杰 Threads 貼文〈老幼健保政府扛，青壯世代安心闖〉",
+    sourceUrl: "https://www.threads.com/@schuanglawyer/post/DazrpnPid7t",
+    sourceType: "candidate",
+    publishedAt: "2026-07-15",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "media",
+        outlet: "中央社",
+        title: "黃世杰公布首波政見 六大面向盼更貼近人民需求",
+        url: "https://www.cna.com.tw/news/aloc/202607270113.aspx",
+        date: "2026-07-27",
+      },
       {
         type: "media",
         outlet: "自由時報",
@@ -1094,11 +1173,11 @@ export const policies: Policy[] = [
     notes: [
       {
         kind: "check",
-        text: "年齡範圍：中央社、自由時報與聯合報〈黃世杰提6政見 桃園市府批「六大皆空」經不起檢驗〉都寫「0至12歲」，聯合報〈批張善政市政停滯 黃世杰首波6政見主打公車改革、友善育兒〉寫「1至12歲」。本頁採多數報導的 0–12 歲。",
+        text: "年齡範圍：候選人貼文寫「0-12歲孩童 健保費全面補助」，中央社、自由時報與聯合報〈黃世杰提6政見 桃園市府批「六大皆空」經不起檢驗〉也寫「0至12歲」；聯合報〈批張善政市政停滯 黃世杰首波6政見主打公車改革、友善育兒〉寫「1至12歲」。本頁照貼文寫 0–12 歲。",
       },
       {
         kind: "check",
-        text: "中央社與聯合報寫「全面補助」，自由時報寫「健保費補助」；各報導都沒有說明補助方式、申請資格或所需經費。",
+        text: "候選人貼文與中央社、聯合報寫「全面補助」，自由時報寫「健保費補助」；貼文與各報導都沒有說明補助方式、申請資格或所需經費。",
       },
       {
         kind: "supplement",
@@ -1303,9 +1382,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.cna.com.tw/news/aloc/202607270113.aspx",
     sourceType: "media",
     publishedAt: "2026-07-27",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "我主張「未達社會共識，不推隨袋徵收」",
+        url: "https://www.threads.com/@schuanglawyer/post/DbPUmGLCZ46",
+        date: "2026-07-26",
+      },
       {
         type: "media",
         outlet: "自由時報",
@@ -1350,6 +1436,10 @@ export const policies: Policy[] = [
       {
         kind: "check",
         text: "7 月首波政見的說法是「不應強制推動」（中央社、自由時報）；9 月 17 日市場掃街時的說法是「未達成共識前暫緩推動，不會貿然執行」（聯合報、壹蘋新聞網）。",
+      },
+      {
+        kind: "supplement",
+        text: "候選人 2026-07-26 的 Threads 貼文主張「未達社會共識，不推隨袋徵收」，分成兩點：回歸民意，停止強制推動（未取得廣大市民共識、相關配套未完善前，絕不強制推動垃圾隨袋徵收）；務實檢討，從源頭減量開始（市府應檢討試辦缺失，完善社區與學校的資源回收分類指引）。",
       },
       {
         kind: "supplement",
@@ -1512,9 +1602,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://wuo-wuo.com/report/instantnews/2503-20261005taoyuan",
     sourceType: "media",
     publishedAt: "2026-10-05",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "這是我想給桃園、給每個家庭的四大承諾",
+        url: "https://www.threads.com/@schuanglawyer/post/Dd8xZqBk6c-",
+        date: "2026-10-01",
+      },
       {
         type: "media",
         outlet: "中央社（聯合新聞網轉載）",
@@ -1584,9 +1681,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://www.youtube.com/shorts/nKjsOJ7z1S8",
     sourceType: "candidate",
     publishedAt: "2026-10-14",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "農民抗高溫 世杰來照顧",
+        url: "https://www.threads.com/@schuanglawyer/post/DbpNZBDid80",
+        date: "2026-08-05",
+      },
       {
         type: "media",
         outlet: "聯合報",
@@ -1738,6 +1842,56 @@ export const policies: Policy[] = [
     ],
     spot: 6,
   },
+  // A7 重劃區（依候選人 Threads 貼文與附圖整理，用語照原文）
+  {
+    id: "e8",
+    slug: "a7-public-works",
+    title: "A7 重劃區：人口成長，公共建設要跟上",
+    category: "environment",
+    summary:
+      "A7 重劃區人口急遽增加，主張加速公園建設、推動滯洪池活化，補足社區、運動及社福設施，解決產專區住宅污水接管問題，改善公車班次站點、完善捷運接駁，打通長慶一街改善交通瓶頸，並加速大崙高中設校。",
+    problemStatement:
+      "候選人說他頻繁收到 A7 居民的反映：大家選擇在這裡落腳，代表對這片新興社區充滿期待，但隨著人口快速成長，從公園綠地是否充足、公車班次及站點的配置，到孩子的就學需求、污水接管、交通瓶頸，甚至是各項公共設施的建設進度，都是大家最迫切在意的問題。",
+    description:
+      "黃世杰 9 月 21 日在 Threads 貼文說明面對 A7 重劃區的發展打算怎麼做；前一天他出席樂善里、文樂里和文桃里的中秋活動時，也向大家報告過。他認為市府必須真正看見 A7 重劃區的急迫需求，加快腳步、提前規劃、積極協調，把民生問題一一解決，讓公共建設跟發展速度一起到位。具體做法依貼文附圖整理。",
+    approach: [
+      "加速公園建設，推動滯洪池活化",
+      "補足社區、運動及社福設施",
+      "解決產專區住宅污水接管問題",
+      "改善公車班次站點，完善捷運接駁",
+      "打通長慶一街，改善交通瓶頸",
+      "加速大崙高中設校",
+    ],
+    audience: "住在 A7 重劃區的居民與家庭",
+    tags: ["A7", "重劃區", "公園", "滯洪池", "社福設施", "污水接管", "公車", "捷運接駁", "長慶一街", "大崙高中"],
+    status: "proposed",
+    sourceTitle: "黃世杰 Threads 貼文〈A7人口成長，公共建設要跟上〉",
+    sourceUrl: "https://www.threads.com/@schuanglawyer/post/Ddi8llviQVn",
+    sourceType: "candidate",
+    publishedAt: "2026-09-21",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    notes: [
+      {
+        kind: "supplement",
+        text: "六項做法取自同一則貼文附的圖卡。貼文提到他和陳雅倫議員、李宗豪議員持續針對市民在意的問題討論解方；11 月 20 日候選人的政見總整理把這一項列在「民生動起來」。本站整理時還沒有找到媒體報導。",
+      },
+      { kind: "check", text: "貼文與圖卡都沒有說明各項建設的地點、時程與經費。" },
+    ],
+    scenarios: [
+      {
+        persona: "剛搬進 A7 新大樓的年輕夫妻",
+        district: "龜山區",
+        text: "社區附近的公園和公共設施還不多，假日帶孩子出門常常要開車。政見提到要加速公園建設，補足社區、運動及社福設施；如果做到，走路就能到的地方會多一些。",
+      },
+      {
+        persona: "每天從 A7 搭捷運上班的通勤族",
+        district: "龜山區",
+        text: "從家裡到捷運站的公車班次少，常常要等。政見提到要改善公車班次站點、完善捷運接駁；如果做到，每天通勤可以少等一點。",
+      },
+    ],
+    spot: 7,
+  },
 
   // 05 未來發展島
   // ✅ 可查證內容（依媒體報導整理，用語照原文）
@@ -1793,9 +1947,23 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/politics/breakingnews/5586851",
     sourceType: "media",
     publishedAt: "2026-09-26",
-    retrievedAt: "2026-11-02",
-    updatedAt: "2026-11-02",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "台積電進駐桃園，五大方針",
+        url: "https://www.threads.com/@schuanglawyer/post/Db-r1KeidMj",
+        date: "2026-08-13",
+      },
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "讓國門之都，跟上世界腳步！讓桃園青年，驕傲返鄉打拚！",
+        url: "https://www.threads.com/@schuanglawyer/post/DdvRTrYCRSF",
+        date: "2026-09-26",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -1857,6 +2025,10 @@ export const policies: Policy[] = [
       },
       {
         kind: "supplement",
+        text: "候選人 2026-08-13 的 Threads 貼文附圖提出「台積電進駐桃園」五大方針：提前佈局土地、水電與人才；推動聯外交通建設；優化周邊生活機能；整合產業聚落，串聯周邊產業園區；主動協調各部會與產業需求。",
+      },
+      {
+        kind: "supplement",
         text: "候選人 2026 年 10 月 30 日在大園的貼文寫：「我會兌現航空城發展『三低一高』產業的承諾，結合在地製造業跟科技產業優勢，積極吸引AI相關產業進駐」。貼文沒有說明「三低一高」指哪些條件。",
       },
     ],
@@ -1913,9 +2085,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/politics/breakingnews/5610434",
     sourceType: "media",
     publishedAt: "2026-10-18",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "世杰挺青年！青年好發展，城市更有力",
+        url: "https://www.threads.com/@schuanglawyer/post/DdbRnwrCeql",
+        date: "2026-09-18",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -2087,9 +2266,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/politics/breakingnews/5568834",
     sourceType: "media",
     publishedAt: "2026-09-09",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "運動心桃園，幸福動起來",
+        url: "https://www.threads.com/@schuanglawyer/post/DdEYEB_CQBw",
+        date: "2026-09-09",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 YouTube",
@@ -2192,9 +2378,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://news.ltn.com.tw/news/politics/breakingnews/5601119",
     sourceType: "media",
     publishedAt: "2026-10-09",
-    retrievedAt: "2026-10-27",
-    updatedAt: "2026-10-27",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "我要讓客家文化不只被看見、被保存，更要走進生活",
+        url: "https://www.threads.com/@schuanglawyer/post/DeOtYJciQeT",
+        date: "2026-10-08",
+      },
       {
         type: "media",
         outlet: "聯合報",
@@ -2293,9 +2486,16 @@ export const policies: Policy[] = [
     sourceUrl: "https://cnews.com.tw/262171028a04/",
     sourceType: "media",
     publishedAt: "2026-10-28",
-    retrievedAt: "2026-10-29",
-    updatedAt: "2026-10-29",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
     extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 Threads",
+        title: "為了讓桃馬交流從理念落實為具體行動，我也提出以下四項政策方向",
+        url: "https://www.threads.com/@schuanglawyer/post/DfD5RKHk0F7",
+        date: "2026-10-29",
+      },
       {
         type: "candidate",
         outlet: "黃世杰 Threads",
@@ -2345,6 +2545,88 @@ export const policies: Policy[] = [
       },
     ],
     spot: 5,
+  },
+  // 觀光四個方向（依候選人 Threads 貼文與四張附圖整理，用語照原文）
+  {
+    id: "u7",
+    slug: "tourism-four",
+    title: "觀光四個方向：國門好景點，擦亮桃園觀光品牌",
+    category: "future",
+    summary:
+      "提出觀光四個方向：桃園觀光品牌重塑、北橫觀光專責治理、步道漁港單車道全面升級、國門首站加深體驗，把景點、交通與地方特色串起來，讓旅客願意多停一天、多走一站。",
+    problemStatement:
+      "候選人指出，桃園不是沒有觀光資源，而是還沒有把這些好資源真正串起來：品牌特色逐漸模糊、景點設施老化、交通串聯不足，國際旅客到了桃園，也常常只是經過、沒有留下來。",
+    description:
+      "黃世杰 10 月 10 日在 Threads 貼文提出觀光四個方向。他認為觀光不能只靠辦一場活動、做一次行銷：景點要有人維護、交通要能串聯、地方特色要能留下來，最後還要讓旅客願意多停一天、多走一站；客家、閩南、原民、眷村、新住民，以及大溪、海線、山區不同的文化，都不應該只是一次性的活動素材。他要把該維護的維護好、該整合的整合起來，讓「國門人流」真正變成「桃園觀光人潮」。具體做法依貼文附的 4 張圖卡整理。",
+    pillars: [
+      {
+        title: "桃園觀光品牌重塑",
+        tagline: "在地文化深度結合",
+        items: ["盤點重整特色活動，打造「心桃園品牌力」", "聯手旅行社、旅宿，推出「點線面主題遊程」", "扶植地方創生，觀光人潮帶動地方經濟"],
+      },
+      {
+        title: "北橫觀光專責治理",
+        tagline: "四大維度提升競爭",
+        items: ["設立北橫風景區營運辦公室", "跨部會計畫結盟，創造國家級預算", "劃設地方級風景特定區", "發展四季帶狀主題旅遊行程"],
+      },
+      {
+        title: "步道、漁港、單車道全面升級",
+        tagline: "景點維護 安心旅遊",
+        items: ["步道總體檢，改善鋪面、照明、指標", "更新竹圍及永安漁港，優化水岸休憩空間", "打通自行車道斷點，串聯山海景點", "建立定期巡檢維護機制，提升景點品質"],
+      },
+      {
+        title: "國門首站加深體驗",
+        tagline: "打造微旅行產業鏈",
+        items: ["規劃 8、24、72 小時旅遊行程", "延長出入境旅客平均停留時間", "串聯交通接駁、景點商圈、觀光農業"],
+      },
+    ],
+    audience: "在桃園遊玩的市民與國內外旅客，以及景點周邊的在地業者",
+    tags: ["觀光", "觀光品牌", "北橫", "風景區", "步道", "漁港", "自行車道", "國門", "地方創生", "主題遊程"],
+    status: "proposed",
+    sourceTitle: "黃世杰 Threads 貼文〈桃園不是沒有觀光資源，而是還沒有把這些好資源，真正串起來！〉",
+    sourceUrl: "https://www.threads.com/@schuanglawyer/post/DeT9bArkz3v",
+    sourceType: "candidate",
+    publishedAt: "2026-10-10",
+    retrievedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    extraSources: [
+      {
+        type: "candidate",
+        outlet: "黃世杰 YouTube",
+        title: "讓旅客留在桃園過夜🧳世杰提出觀光發展方向：航空城主題樂園🎡進駐、國門微旅行串聯北橫",
+        url: "https://www.youtube.com/shorts/tTQUL0bXTIc",
+        date: "2026-11-18",
+      },
+    ],
+    notes: [
+      {
+        kind: "supplement",
+        text: "四個方向的具體做法取自同一則貼文附的 4 張圖卡（北橫的四項依貼文「從組織、資金、法規、品牌四個面向重新整理北橫」的順序）；11 月 20 日候選人的政見總整理把這一項列在「文化觀光亮起來」。本站整理時還沒有找到報導這四個方向的媒體報導。",
+      },
+      {
+        kind: "check",
+        text: "11 月 18 日的官方短影音標題提到「航空城主題樂園進駐、國門微旅行串聯北橫」；本站還沒讀到這支短影音的說明欄，主題樂園也不在 10 月 10 日的四個方向裡，所以本頁不列。",
+      },
+      { kind: "check", text: "貼文與圖卡都沒有說明北橫風景區營運辦公室、地方級風景特定區的範圍與時程，竹圍及永安漁港要更新哪些設施，以及經費來源。" },
+    ],
+    scenarios: [
+      {
+        persona: "在竹圍漁港賣海鮮的攤商",
+        district: "大園區",
+        text: "假日來吃海鮮的人不少，但港邊能坐下來休息的地方不多。政見提到要更新竹圍及永安漁港、優化水岸休憩空間；如果做到，客人也許願意多待一會兒。",
+      },
+      {
+        persona: "常有國外朋友來訪的上班族",
+        district: "桃園區",
+        text: "朋友下飛機後通常直接去台北。政見提到要規劃 8、24、72 小時旅遊行程，串聯交通接駁、景點商圈；如果做到，我可以先帶朋友在桃園玩一天。",
+      },
+      {
+        persona: "在復興區開民宿的主人",
+        district: "復興區",
+        text: "北橫的遊客淡旺季差很多。政見提到要發展四季帶狀主題旅遊行程、設立北橫風景區營運辦公室；如果做到，淡季也比較有機會有客人上山。",
+      },
+    ],
+    spot: 6,
   },
 ];
 

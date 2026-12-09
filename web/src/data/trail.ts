@@ -32,6 +32,371 @@ export type TrailEntry = {
 
 export const trail: TrailEntry[] = [
   {
+    id: "2026-11-23-zhongli-junction",
+    date: "2026-11-23",
+    kind: "visit",
+    district: "中壢區",
+    place: "環北路、延平路口",
+    title: "在環北路、延平路口向上班上課的市民問好",
+    summary: "早上貼文寫：「中壢早安☀️我在環北路、延平路口，跟上班上課的市民朋友問好！」",
+    sources: [{ outlet: "黃世杰 Threads", title: "中壢早安，我在環北路、延平路口跟上班上課的市民朋友問好", url: "https://www.threads.com/@schuanglawyer/post/DgEBEkKiDAg", date: "2026-11-23" }],
+  },
+  {
+    // 預告寫「蔡英文總統」、直播貼文寫「蔡英文前總統」，summary 照直播貼文
+    id: "2026-11-22-north-rally",
+    date: "2026-11-22",
+    kind: "event",
+    district: "桃園區",
+    place: "朝陽公園",
+    title: "參加「黃世杰北桃園大團杰之夜」",
+    summary:
+      "前兩天預告 11/22（日）17:00 進場，地點在朝陽公園（桃園區三民路二段212號）；當天傍晚貼文寫「各位親愛的市民朋友，朝陽公園見！」並同步直播，直播貼文寫：「賴清德總統、蔡英文前總統、行政院卓榮泰院長、勞動部洪申翰部長，齊聚北桃園，①起挺黃世杰。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "【直播中】2026黃世杰北桃園大團杰之夜", url: "https://www.threads.com/@schuanglawyer/post/DgCjK3-I5h9", date: "2026-11-22" },
+      { outlet: "YouTube", title: "【直播】2026黃世杰北桃園大團杰之夜", url: "https://www.youtube.com/live/0vHMkpdT7-U", date: "2026-11-22" },
+      { outlet: "黃世杰 Threads", title: "各位親愛的市民朋友，朝陽公園見！", url: "https://www.threads.com/@schuanglawyer/post/DgCe1efiCGt", date: "2026-11-22" },
+      { outlet: "黃世杰 Threads", title: "黃世杰北桃園大團杰之夜，邀請您杰伴同行（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df9yWH6mvq_", date: "2026-11-20" },
+    ],
+  },
+  {
+    id: "2026-11-22-xinwu-walk",
+    date: "2026-11-22",
+    kind: "visit",
+    district: "新屋區",
+    place: "新屋市區",
+    title: "回到家鄉新屋，在新屋市區徒步掃街",
+    summary:
+      "前一天預告 11/22（日）07:30 在新屋國小門口集合，要再次回到家鄉新屋，走到最熟悉的新屋街頭，緊握大家的手；當天早上貼文寫：「恁早☀️我在新屋市區徒步掃街中！」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "恁早，我在新屋市區徒步掃街中！", url: "https://www.threads.com/@schuanglawyer/post/DgBhhclki2-", date: "2026-11-22" },
+      { outlet: "黃世杰 Threads", title: "明天早上，世杰要再次回到我的家鄉新屋（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df_hav4GvEu", date: "2026-11-21" },
+    ],
+  },
+  {
+    id: "2026-11-21-jiaobanshan",
+    date: "2026-11-21",
+    kind: "visit",
+    district: "復興區",
+    place: "角板山形象商圈",
+    title: "到角板山形象商圈向鄉親問好",
+    summary:
+      "前一天預告 11/21（六）14:00 在仁愛公有收費平面停車場集合，到角板山形象商圈和復興區的鄉親打招呼；當天下午貼文寫：「我在復興區！跟角板山形象商圈的市民朋友問好！」晚上貼文寫，未來將持續關注復興區的交通建設與商圈發展，推動北橫觀光振興，讓醫療服務走進部落，照顧每位鄉親的需求，同時積極為地方爭取更多資源，帶動復興區整體發展。",
+    policies: ["indigenous-four"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天下午，世杰來到復興區角板山形象商圈", url: "https://www.threads.com/@schuanglawyer/post/DgAcYG0Izjb", date: "2026-11-21" },
+      { outlet: "黃世杰 Threads", title: "我在復興區！跟角板山形象商圈的市民朋友問好！", url: "https://www.threads.com/@schuanglawyer/post/Df_nLyqCJ0m", date: "2026-11-21" },
+      { outlet: "黃世杰 Threads", title: "世杰要來到角板山形象商圈，和復興區的鄉親朋友們打招呼（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df9QJiBo2Jo", date: "2026-11-20" },
+    ],
+  },
+  {
+    id: "2026-11-21-nanmen-market",
+    date: "2026-11-21",
+    kind: "visit",
+    district: "桃園區",
+    place: "南門市場",
+    title: "到南門市場向攤商、市民問好",
+    summary:
+      "前一天預告 11/21（六）08:00 在喜憨兒南門公園庇護商店集合，到南門市場和鄉親打招呼，並提到未來除了讓傳統市場保有熟悉人情味，也將持續改善市場環境與設施，提升採買品質；當天早上貼文寫：「現此時，世杰在南門市場，向早起的市民跟攤商朋友問好☀️」",
+    policies: ["traditional-markets"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "現此時，世杰在南門市場，向早起的市民跟攤商朋友問好", url: "https://www.threads.com/@schuanglawyer/post/Df-8VliiLXR", date: "2026-11-21" },
+      { outlet: "黃世杰 Threads", title: "溫暖出發！明早來到南門市場（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df9KkWhIwVU", date: "2026-11-20" },
+    ],
+  },
+  {
+    // 當天貼文沒有寫「我」到場，附圖可以看到黃世杰和蕭美琴副總統一起在鎮撫宮前和民眾互動
+    id: "2026-11-20-zhenfu-temple",
+    date: "2026-11-20",
+    kind: "event",
+    district: "桃園區",
+    place: "桃園鎮撫宮",
+    title: "和蕭美琴副總統到桃園鎮撫宮",
+    summary:
+      "前一天預告 11/20（五）13:00 蕭美琴副總統將到桃園鎮撫宮（桃園區青溪里鎮撫街43號）參香祈福；當天貼文寫：「蕭美琴副總統今天代表賴清德總統，來到桃園鎮撫宮贈匾。鎮撫宮是小檜溪在地信仰中心，長年庇佑地方平安，更是深耕公益、凝聚在地善念的重要力量。」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "蕭美琴副總統今天代表賴清德總統，來到桃園鎮撫宮贈匾", url: "https://www.threads.com/@schuanglawyer/post/Df9ct0GmxTr", date: "2026-11-20" },
+      { outlet: "黃世杰 Threads", title: "明天，蕭美琴副總統將到桃園鎮撫宮參香祈福！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df6vG4JGob-", date: "2026-11-19" },
+    ],
+  },
+  {
+    id: "2026-11-20-zhongli-markets",
+    date: "2026-11-20",
+    kind: "visit",
+    district: "中壢區",
+    place: "新明市場、萬利市場",
+    title: "到新明市場、萬利市場向攤商、市民問好",
+    summary:
+      "前一天預告 11/20（五）09:30 在中壢區明德路60號集合，安排新明市場與萬利市場的雙市場行程，並提到「中壢是桃園發展大動脈，世杰未來會加速區域交通順暢、全面提升市容品質，打造更宜居、更繁榮的中壢」；當天早上貼文寫：「感謝中壢鄉親的熱情❤️‍🔥 開掃新明市場、萬利市場！」",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "感謝中壢鄉親的熱情，開掃新明市場、萬利市場！", url: "https://www.threads.com/@schuanglawyer/post/Df8i4fJiJn5", date: "2026-11-20" },
+      { outlet: "黃世杰 Threads", title: "雙市場連線！明日中壢作伙挺（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df6Ozswo81i", date: "2026-11-19" },
+    ],
+  },
+  {
+    // 隔天凌晨貼文「今天杰伴車掃到八德、楊梅」寫了兩場車掃，依區分成兩筆；沒有抓到這天的預告與路線貼文，
+    // 貼文沒寫時間，也沒寫郭昱晴、林俊憲兩位委員各陪哪一場，所以兩筆都不寫來賓
+    id: "2026-11-19-sweep-yangmei",
+    date: "2026-11-19",
+    kind: "visit",
+    district: "楊梅區",
+    place: "楊梅區",
+    title: "在楊梅區車隊掃街",
+    summary:
+      "隔天凌晨貼文寫：「冷風吹不熄熱情！今天杰伴車掃到八德、楊梅🚗」氣溫下降很多，但是看到市民朋友冒著冷風，站出來為世杰吶喊加油，心裡非常感動；感謝萬老師郭昱晴委員、戒慎恐懼會長林俊憲委員來相挺。",
+    sources: [{ outlet: "黃世杰 Threads", title: "冷風吹不熄熱情！今天杰伴車掃到八德、楊梅", url: "https://www.threads.com/@schuanglawyer/post/Df7m5CDo8AF", date: "2026-11-20" }],
+  },
+  {
+    id: "2026-11-19-sweep-bade",
+    date: "2026-11-19",
+    kind: "visit",
+    district: "八德區",
+    place: "八德區",
+    title: "在八德區車隊掃街",
+    summary:
+      "隔天凌晨貼文寫：「冷風吹不熄熱情！今天杰伴車掃到八德、楊梅🚗」氣溫下降很多，但是看到市民朋友冒著冷風，站出來為世杰吶喊加油，心裡非常感動；感謝萬老師郭昱晴委員、戒慎恐懼會長林俊憲委員來相挺。",
+    sources: [{ outlet: "黃世杰 Threads", title: "冷風吹不熄熱情！今天杰伴車掃到八德、楊梅", url: "https://www.threads.com/@schuanglawyer/post/Df7m5CDo8AF", date: "2026-11-20" }],
+  },
+  {
+    // 當天貼文「今天車掃來到楊梅、大園！」同時寫了下午楊梅、晚上大園兩場車掃，依場次分成兩筆
+    id: "2026-11-18-sweep-dayuan",
+    date: "2026-11-18",
+    kind: "visit",
+    district: "大園區",
+    place: "大園區",
+    title: "和陳柏惟在大園區車隊掃街",
+    summary:
+      "前一天預告 11/18 19:00 大園區車隊掃街 ft. 立院榮譽顧問陳柏惟；當天深夜貼文寫：「今天車掃來到楊梅、大園！桃園是黃世杰一生的全部，我會用拚命三郎的精神，把我的市政願景，落實在這片土地的每條巷弄、每個角落。」感謝3Q陳柏惟用活力陪伴大園鄉親與線上網友，讓車掃充滿歡笑。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天車掃來到楊梅、大園！", url: "https://www.threads.com/@schuanglawyer/post/Df47JEzo-sQ", date: "2026-11-19" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃接下來要到楊梅區、大園區跟大家見面！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df1niPQE-jn", date: "2026-11-17" },
+      { outlet: "黃世杰 Threads", title: "楊梅區、大園區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df1oCkxIyMC", date: "2026-11-17" },
+    ],
+  },
+  {
+    // 起點在平鎮區延平路三段，路線大多在楊梅；依貼文「今天車掃來到楊梅、大園」歸楊梅區
+    id: "2026-11-18-sweep-yangmei",
+    date: "2026-11-18",
+    kind: "visit",
+    district: "楊梅區",
+    place: "楊梅區",
+    title: "和楊烈在楊梅區車隊掃街",
+    summary:
+      "前一天預告 11/18 14:00 楊梅區車隊掃街 ft. 藝人楊烈；當天深夜貼文寫：「今天車掃來到楊梅、大園！」感謝楊烈大哥改編歌詞「如果能夠，把世杰放在你左右」，溫暖了大家。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天車掃來到楊梅、大園！", url: "https://www.threads.com/@schuanglawyer/post/Df47JEzo-sQ", date: "2026-11-19" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃接下來要到楊梅區、大園區跟大家見面！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df1niPQE-jn", date: "2026-11-17" },
+      { outlet: "黃世杰 Threads", title: "楊梅區、大園區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df1oCkxIyMC", date: "2026-11-17" },
+    ],
+  },
+  {
+    // 隔天貼文「車掃來到龜山、觀音！」同時寫了兩場車掃，依場次分成兩筆；何志偉陪觀音場依當天的觀音區車掃資訊更新貼文
+    id: "2026-11-17-sweep-guanyin",
+    date: "2026-11-17",
+    kind: "visit",
+    district: "觀音區",
+    place: "觀音區",
+    title: "和何志偉在觀音區車隊掃街",
+    summary:
+      "當天上午貼文更新觀音區車掃資訊：晚上邀請總統府何志偉副秘書長一起到觀音和大家打招呼，車掃路線不變。隔天貼文寫：「車掃來到龜山、觀音！」兩地的生活面貌不同，但市民朋友有同樣炙熱的心，「大家期盼市政再次動起來，交通建設、產業發展大步向前」；感謝過去一路栽培他的觀音鄉親，沿途給他最熱情奔放的鼓勵。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "車掃來到龜山、觀音！", url: "https://www.threads.com/@schuanglawyer/post/Df3L1KkEkGy", date: "2026-11-18" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃觀音區車掃資訊更新（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Df065ISkyNq", date: "2026-11-17" },
+    ],
+  },
+  {
+    // 官方貼文沒寫龜山場的時段、起點和陪同者；林楚茵陪龜山場、從虎頭山創新園區出發，依自由時報報導
+    id: "2026-11-17-sweep-guishan",
+    date: "2026-11-17",
+    kind: "visit",
+    district: "龜山區",
+    place: "龜山區",
+    title: "和林楚茵在龜山區車隊掃街",
+    summary:
+      "隔天貼文寫：「車掃來到龜山、觀音！一路上，好多市民朋友聽見聲音，特地從家裡跑出來為我們揮手加油」，感謝林楚茵委員、總統府何志偉副秘書長來陪他車掃。自由時報報導，下午的龜山車掃由立委林楚茵與市議員李宗豪、陳雅倫陪同，車隊從虎頭山創新園區出發。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "車掃來到龜山、觀音！", url: "https://www.threads.com/@schuanglawyer/post/Df3L1KkEkGy", date: "2026-11-18" },
+      {
+        outlet: "自由時報",
+        title: "林楚茵、何志偉陪同黃世杰車掃 小二生手寫信喊「叫爸媽投你」！",
+        url: "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5644254",
+        date: "2026-11-17",
+      },
+    ],
+  },
+  {
+    // 官方貼文只有預告和直播連結；發表會上談的政見依台灣好新聞的報導
+    id: "2026-11-17-policy-presentation",
+    date: "2026-11-17",
+    kind: "media",
+    title: "參加桃園市第4屆市長選舉公辦電視政見發表會",
+    summary:
+      "當天早上貼文寫：「2026桃園市長公辦電視政見發表會，即將登場！」要向市民朋友分享市政願景：「我心目中的桃園，是一座年輕有活力的城市，是連結台灣與世界的國門心都，更是235萬市民都宜居宜業的幸福家園。」並在 YouTube 直播。台灣好新聞報導，他以產業升級、交通改革及醫療建設為第一階段三大施政主軸，包括爭取台積電進駐龍科三期、優先解決「幽靈公車」問題、建立「幹線、生活圈、接駁」三級公共運輸路網、加速捷運綠線、綠線延伸中壢及棕線等工程、重新啟動清大醫院BOT計畫；第二輪提出文化觀光、青年住宅及育兒教育等規劃，包括發展「演唱會經濟」、「國門微旅行」、4年內釋出至少2,000戶婚育宅、建置「透明育兒地圖」、推動教師行政減量及打造「十分鐘遊戲圈」。",
+    policies: [
+      "industry-four",
+      "bus-network-reform",
+      "three-hubs-six-lines",
+      "better-healthcare",
+      "arts-culture-wave",
+      "housing-policy",
+      "friendly-childcare",
+      "education-five",
+      "ten-minute-playgrounds",
+    ],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "2026桃園市長公辦電視政見發表會，即將登場！", url: "https://www.threads.com/@schuanglawyer/post/Df0knigmopQ", date: "2026-11-17" },
+      { outlet: "黃世杰 Threads", title: "直播：桃園市第4屆市長選舉公辦電視政見發表會", url: "https://www.threads.com/@schuanglawyer/post/Df0rXzJEqfK", date: "2026-11-17" },
+      {
+        outlet: "台灣好新聞",
+        title: "出席公辦政見會　黃世杰提產業交通醫療三大改革打造「國門心都世界桃園」",
+        url: "https://tw.news.yahoo.com/%E5%87%BA%E5%B8%AD%E5%85%AC%E8%BE%A6%E6%94%BF%E8%A6%8B%E6%9C%83-%E9%BB%83%E4%B8%96%E6%9D%B0%E6%8F%90%E7%94%A2%E6%A5%AD%E4%BA%A4%E9%80%9A%E9%86%AB%E7%99%82%E4%B8%89%E5%A4%A7%E6%94%B9%E9%9D%A9%E6%89%93%E9%80%A0-%E5%9C%8B%E9%96%80%E5%BF%83%E9%83%BD%E4%B8%96%E7%95%8C%E6%A1%83%E5%9C%92-071246783.html",
+        date: "2026-11-17",
+      },
+    ],
+  },
+  {
+    // 當天貼文「早安大溪！晚安內壢！」同時寫了早上大溪、晚上中壢兩場車掃，依場次分成兩筆
+    id: "2026-11-16-sweep-zhongli",
+    date: "2026-11-16",
+    kind: "visit",
+    district: "中壢區",
+    place: "內壢",
+    title: "和郭昱晴在中壢區車隊掃街",
+    summary:
+      "前一天預告 11/16 19:00 中壢區車隊掃街 ft. 郭昱晴委員，晚上同步直播；當天貼文寫：「早安大溪！晚安內壢！」感謝李正皓主持人、郭昱晴委員兩位戰將來陪他車掃，「投票倒數12天，翻轉桃園的機會近在眼前」。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "早安大溪！晚安內壢！", url: "https://www.threads.com/@schuanglawyer/post/Dfzs-Gco8r-", date: "2026-11-16" },
+      { outlet: "黃世杰 Threads", title: "直播中：2026黃世杰 中壢區車隊掃街 ft. 郭昱晴", url: "https://www.threads.com/@schuanglawyer/post/DfzOR3FI7ly", date: "2026-11-16" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃腳步不停，明天到大溪、中壢！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Dfv4PgQIx3t", date: "2026-11-15" },
+      { outlet: "黃世杰 Threads", title: "大溪區、中壢區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Dfv4S9RoxyS", date: "2026-11-15" },
+    ],
+  },
+  {
+    id: "2026-11-16-sweep-daxi",
+    date: "2026-11-16",
+    kind: "visit",
+    district: "大溪區",
+    place: "大溪區",
+    title: "和李正皓在大溪區車隊掃街",
+    summary:
+      "前一天預告 11/16 09:30 大溪區車隊掃街 ft. 知名主持人李正皓；當天貼文寫：「早安大溪！晚安內壢！即使是被視為艱困的地帶，只要堅持信念，就能看見希望。市民想要改變怠速市政的渴望，已經匯聚成一股強大的力量。」感謝李正皓主持人、郭昱晴委員兩位戰將來陪他車掃。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "早安大溪！晚安內壢！", url: "https://www.threads.com/@schuanglawyer/post/Dfzs-Gco8r-", date: "2026-11-16" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃腳步不停，明天到大溪、中壢！（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Dfv4PgQIx3t", date: "2026-11-15" },
+      { outlet: "黃世杰 Threads", title: "大溪區、中壢區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/Dfv4S9RoxyS", date: "2026-11-15" },
+    ],
+  },
+  {
+    id: "2026-11-15-sweep-guishan",
+    date: "2026-11-15",
+    kind: "visit",
+    district: "龜山區",
+    place: "龜山區",
+    title: "和吳怡農在龜山區車隊掃街",
+    summary:
+      "前一天預告 11/15 14:00 杰伴大車掃到龜山，歡迎壯闊台灣聯盟創辦人吳怡農攜手同行；當晚貼文寫：「感謝龜山市民朋友的熱情支持！」看見大家跟家人、孩子跟寵物一起到戶外跟掃街車隊打招呼，「民主可以充滿歡樂、希望與期待感」；未來擔任市長，會全力兌現對交通改善、托育量能及寵物友善的承諾。吳怡農戴上企鵝帽陪他一起車掃。",
+    policies: ["friendly-childcare", "pet-friendly"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "感謝龜山市民朋友的熱情支持！", url: "https://www.threads.com/@schuanglawyer/post/DfxEm5jo1ka", date: "2026-11-15" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃到龜山，歡迎壯闊台灣聯盟創辦人吳怡農攜手同行（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DftaNxho2Ux", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "車掃路線：成功陸橋→文青水園水資源回收中心（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DftaOnvI-K4", date: "2026-11-14" },
+    ],
+  },
+  {
+    id: "2026-11-15-guishan-market",
+    date: "2026-11-15",
+    kind: "visit",
+    district: "龜山區",
+    place: "龜山市場",
+    title: "到龜山市場向攤商、市民問好",
+    summary:
+      "早上貼文寫：「龜山𠢕早！我正在龜山市場掃街」；中午貼文寫：「今天我再度來到龜山市場，市民一次比一次熱情。」有位老闆說上次看到他的時候比較大隻、現在瘦太多，離開前還特別準備點心；也拜訪了新住民姐妹的店，收到他們特別送上的家鄉美食。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今天我再度來到龜山市場，市民一次比一次熱情", url: "https://www.threads.com/@schuanglawyer/post/DfwE7P4I6Vw", date: "2026-11-15" },
+      { outlet: "黃世杰 Threads", title: "龜山𠢕早！我正在龜山市場掃街", url: "https://www.threads.com/@schuanglawyer/post/DfvjQDtCIfC", date: "2026-11-15" },
+    ],
+  },
+  {
+    // 起點在平鎮區中豐路，路線大多在龍潭；依貼文「今晚杰伴車隊來到龍潭」歸龍潭區
+    id: "2026-11-14-sweep-longtan",
+    date: "2026-11-14",
+    kind: "visit",
+    district: "龍潭區",
+    place: "龍潭",
+    title: "和張雅琳在龍潭區車隊掃街",
+    summary:
+      "前兩天預告 11/14 17:00 龍潭區車隊掃街 ft. 張雅琳委員；當晚貼文寫：「今晚杰伴車隊來到龍潭，雖然天氣濕冷，沿路還是有許多不畏風雨跟黑暗的市民朋友，站出來跟世杰揮手。」提到龍潭轉運站啟用隔天，他清晨六點半就到公車站瞭解民眾反映的狀況，隨後也提出完整公車政見，要解決通勤族的問題；四年前和文燦、運鵬一起推動台積電進駐龍科三期，「我們必須讓先進製程落腳、讓優質工作機會留下來」。",
+    policies: ["bus-network-reform", "industry-four"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "今晚杰伴車隊來到龍潭", url: "https://www.threads.com/@schuanglawyer/post/Dfufd6wowTR", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "早上09:30 中壢區 ft. 陳其邁市長、傍晚17:00 龍潭區 ft. 張雅琳委員（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfsB7S8oyPe", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃繼續向前衝！11/14 中壢區、龍潭區車隊掃街（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfpQRs2o5gd", date: "2026-11-12" },
+      { outlet: "黃世杰 Threads", title: "中壢區、龍潭區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfpQodNI24D", date: "2026-11-12" },
+    ],
+  },
+  {
+    id: "2026-11-14-lee-po-she",
+    date: "2026-11-14",
+    kind: "event",
+    district: "桃園區",
+    place: "李柏瑟競選總部",
+    title: "參加李柏瑟議員候選人競選總部成立大會",
+    summary:
+      "參加桃園區市議員候選人李柏瑟的競選總部成立大會，簽署「反霸凌盟友證」，與柏瑟共同宣示守護孩子與校園安全的決心。貼文寫，未來將從校園安全、教育制度到通學環境全面推動改革，建立公正調處機制並推動教師行政減量；交通方面推動通學步道一校一改善，全面改革公車路網、讓桃園人告別幽靈公車，並加速推動捷運綠線、棕線及鐵路地下化建設。",
+    policies: ["anti-bullying", "education-five", "bus-network-reform", "three-hubs-six-lines"],
+    sources: [{ outlet: "黃世杰 Threads", title: "今天參加李柏瑟議員候選人的競選總部成立大會", url: "https://www.threads.com/@schuanglawyer/post/DfuVtmNE_j-", date: "2026-11-14" }],
+  },
+  {
+    id: "2026-11-14-sweep-zhongli",
+    date: "2026-11-14",
+    kind: "visit",
+    district: "中壢區",
+    place: "中壢區",
+    title: "和陳其邁在中壢區車隊掃街",
+    summary:
+      "前兩天預告 11/14 09:30 中壢區車隊掃街 ft. 高雄市陳其邁市長；當天貼文寫：「其邁緊緊緊kín！世杰遽遽遽giag！」感謝陳其邁市長一早到中壢陪他車掃，市長還特別準備個人應援小卡；他把握車掃空檔向其邁市長請益，包括桃園人最關心的產業發展、演唱會經濟，「都是我們必須努力追趕的領域」；在龍岡有非常多市民朋友出來打招呼。",
+    policies: ["industry-four", "arts-culture-wave"],
+    sources: [
+      { outlet: "黃世杰 Threads", title: "其邁緊緊緊kín！世杰遽遽遽giag！", url: "https://www.threads.com/@schuanglawyer/post/DftxyfzI2j8", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "早上09:30 中壢區 ft. 陳其邁市長、傍晚17:00 龍潭區 ft. 張雅琳委員（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfsB7S8oyPe", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃繼續向前衝！11/14 中壢區、龍潭區車隊掃街（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfpQRs2o5gd", date: "2026-11-12" },
+      { outlet: "黃世杰 Threads", title: "中壢區、龍潭區車隊掃街路線（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfpQodNI24D", date: "2026-11-12" },
+    ],
+  },
+  {
+    // 11/13 的直播貼文同時寫了 16:30、18:00 兩場，依場次分成兩筆
+    id: "2026-11-13-sweep-zhongli",
+    date: "2026-11-13",
+    kind: "visit",
+    district: "中壢區",
+    place: "中壢區",
+    title: "和沈伯洋在中壢區車隊掃街",
+    summary:
+      "11/11 預告「洋流號 X 團杰號｜中壢杰伴同行」，邀請直屬學弟、台北市長候選人沈伯洋來到他的家鄉，11/13 18:00-20:00 車掃，終點（中壢圖書館前）安排對談。當晚貼文寫：「我跟撲馬在大學認識，踏入學術界、投入公共事務。現在，在政治路上再次相遇。」「洋流點燃了大家的熱情。」午夜貼文寫：「今晚的桃園，對我們來說都很不同。」謝謝每一位用力朝他揮手、為他加油打氣的市民朋友。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "我跟撲馬在大學認識", url: "https://www.threads.com/@schuanglawyer/post/Dfr4LyMo0rZ", date: "2026-11-13" },
+      { outlet: "黃世杰 Threads", title: "今晚的桃園，對我們來說都很不同", url: "https://www.threads.com/@schuanglawyer/post/DfsBuyII8Cd", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "直播中：中壢區車掃16:30 ft.黃偉哲市長＆18:00 ft. 撲馬沈伯洋", url: "https://www.threads.com/@schuanglawyer/post/DfrMCLMo5CI", date: "2026-11-13" },
+      { outlet: "黃世杰 Threads", title: "洋流號 X 團杰號｜中壢杰伴同行（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DflQMmFmgyw", date: "2026-11-11" },
+      { outlet: "黃世杰 Threads", title: "11/13 洋流杰伴車掃路線及打氣站（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DflwS7HiWJ9", date: "2026-11-11" },
+      { outlet: "黃世杰 Threads", title: "車掃路線：南競辦公室→中壢圖書館（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfmihQYgOEZ", date: "2026-11-11" },
+    ],
+  },
+  {
+    id: "2026-11-13-sweep-qingpu",
+    date: "2026-11-13",
+    kind: "visit",
+    district: "中壢區",
+    place: "青埔、中壢",
+    title: "和黃偉哲在青埔、中壢一帶車隊掃街",
+    summary:
+      "11/11 預告 11/13 16:30-17:30 杰伴大車掃在中壢，歡迎全糖市黃偉哲市長北上相挺。隔天貼文寫：「昨天偉哲市長特地北上，到青埔、中壢一帶陪我掃街。」黃偉哲送他竹蜻蜓，祝福「世杰一飛沖天、心想事成」；他也趁機向偉哲市長取經，未來能夠如何把台南的小黃公車經驗，轉化為真正適合桃園交通的一帖良方。",
+    sources: [
+      { outlet: "黃世杰 Threads", title: "謝謝大雄市長黃偉哲送我竹蜻蜓", url: "https://www.threads.com/@schuanglawyer/post/DftqLmGI6yg", date: "2026-11-14" },
+      { outlet: "黃世杰 Threads", title: "直播中：中壢區車掃16:30 ft.黃偉哲市長＆18:00 ft. 撲馬沈伯洋", url: "https://www.threads.com/@schuanglawyer/post/DfrMCLMo5CI", date: "2026-11-13" },
+      { outlet: "黃世杰 Threads", title: "杰伴大車掃在中壢，歡迎全糖市黃偉哲市長北上相挺（行程預告）", url: "https://www.threads.com/@schuanglawyer/post/DfmcDMYknBi", date: "2026-11-11" },
+    ],
+  },
+  {
     id: "2026-11-12-nankan-market",
     date: "2026-11-12",
     kind: "visit",
