@@ -26,6 +26,15 @@ export const changeTypeInfo: Record<ChangeType, { label: string; desc: string }>
 
 export const changelog: ChangeEntry[] = [
   {
+    id: "2026-12-10-no-reservoir-pond-solar",
+    date: "2026-12-10",
+    type: "added",
+    title: "新增政見「水庫、埤塘光電：生態優先，絕不推動」",
+    summary:
+      "收錄候選人 11 月 18 日、25 日在 Threads 的說法：不允許任何水庫裝設光電板、保護桃園人飲水的安全，秉持生態優先原則，絕不推動埤塘光電。11 月 20 日的政見總整理沒有列這一項。宜居環境島的埤塘裡多了一座有白鷺鷥的生態小島。",
+    policies: ["no-reservoir-pond-solar"],
+  },
+  {
     id: "2026-11-23-tourism",
     date: "2026-11-23",
     type: "added",
